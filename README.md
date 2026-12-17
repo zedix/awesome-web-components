@@ -263,6 +263,7 @@ Some [tools/libraries](https://webcomponents.dev/blog/all-the-ways-to-make-a-web
 - [SAP UI5](https://github.com/SAP/ui5-webcomponents)
 - [Vaadin](https://github.com/vaadin/web-components) ❤︎
   - [Documentation](https://vaadin.com/docs/latest/ds/overview)
+- [CryptoRill](https://github.com/cryptorill/web-components)
 
 ## Design Systems build with Web Components
 
