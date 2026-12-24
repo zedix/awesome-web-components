@@ -392,6 +392,7 @@ const isEven = new Signal.Computed(() => (counter.get() & 1) == 0);
 - [Stripe Pricing Table](https://stripe.com/docs/payments/checkout/pricing-table)
 - [Native dual range input](https://github.com/stanko/dual-range-input)
 - [videojs-story-view](https://github.com/hicay/videojs-story-view)
+- [lit-plandalf](https://github.com/plandalf/lit-plandalf)
 
 ## History
 
